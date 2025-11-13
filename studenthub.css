@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+body{
+    line-height: 1.6;
+    color: rgb(185, 187, 186);
+
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+}
+.navbar{
+    background-color: rgb(22, 3, 60);
+    color: blanchedalmond;
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+
+}
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+
+}
+.nav-menu{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    
+}
+.nav-menu a{
+    color: antiquewhite;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.nav-menu a:hover{
+    color: blueviolet;
+}
+.hero{
+    background: linear-gradient(135deg, rgb(23, 34, 66) );
+    color: white;
+    padding: 150px 0 100px;
+    text-align: center;
+}
+.hero-content h2{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.hero-content p{
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.cta-button{
+    background: rgba(138, 16, 16, 0.9);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition:  background 0.3s;
+}
+.cta-button:hover{
+    background: crimson;
+}
+.features{
+    padding: 80px;
+    background: darkorchid;
+}
+.features h3{
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    color: #3498db;
+}
+
+.feature-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minimax(250px, 1fr));
+    gap: 2rem;
+}
+.feature-card{
+    background: whitesmoke;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,1);
+    transition: transform 0.3s;
+}
+.resources{
+    padding: 80px 0;
+}
+.resources h3{
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    color: black;
+}
+.resource-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minimax(250px, 1fr));
+    gap: 2rem;
+}
+.resource-item{
+    padding: 1.5rem;
+    border-left: 4px solid #3498db;
+    background: whitesmoke;   
+}
+.resource-item h4{
+    color: tomato;
+    margin-bottom: 0.5rem;
+}
+.footer{
+    background: sienna;
+    color: black;
+    text-align: center;
+    padding: 2rem 0;
+}
